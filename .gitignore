@@ -1,0 +1,25 @@
+config.json
+.local/
+.web_jobs/
+.lawgo_cache*/
+__pycache__/
+.venv/
+.embedding_cache/
+output/
+input/
+.DS_Store
+.env
+.env.*
+!.env.example
+.llm_cache*/
+*.log
+*.pem
+*.key
+.pytest_cache/
+.dev-deps/
+.verification/
+
+# 로컬 실행용 번들 라이브러리와 캐시 (requirements.txt로 설치)
+vendor/
+runtime/
+runtime_cache/
